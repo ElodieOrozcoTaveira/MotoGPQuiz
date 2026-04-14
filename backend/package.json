@@ -1,9 +1,16 @@
 {
+  "name": "ogpquiz-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
   "dependencies": {
     "@prisma/client": "^7.7.0",
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^25.6.0",
     "@types/pg": "^8.20.0",
     "argon2": "^0.44.0",
     "dotenv": "^17.4.2",
@@ -14,7 +21,6 @@
     "prettier": "^3.8.2",
     "prisma": "^7.7.0",
     "sass": "^1.99.0",
-    "typescript": "^6.0.2",
     "zod": "^4.3.6"
   },
   "prettier": {
@@ -44,5 +50,9 @@
     "arrowParens": "avoid",
     "htmlWhitespaceSensitivity": "css",
     "quoteProps": "as-needed"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.2"
   }
 }
